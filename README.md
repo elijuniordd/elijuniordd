@@ -112,10 +112,23 @@ Salesforce para rastrear cafés especiais de Minas, da fazenda ao lote, com um p
 <a href="https://www.linkedin.com/in/elijddias/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:elijuniordias098@gmail.com" target="_blank"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/elijuniordd" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
+<!-- TRAILHEAD: o cartão do Trailhead entra aqui quando o link do perfil estiver confirmado. -->
 <br /><br />
 <img alt="Followers" src="https://img.shields.io/github/followers/elijuniordd?style=social"/>
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=elijuniordd&color=00A1E0&style=flat&label=Visualiza%C3%A7%C3%B5es"/>
 
+</div>
+
+</div>
+
+-----
+
+<div>
+
+:snake:&nbsp;Minhas contribuições:
+
+<div align="center">
+<img alt="Cobrinha comendo os quadradinhos de contribuição do GitHub" src="https://raw.githubusercontent.com/elijuniordd/elijuniordd/output/cobrinha.svg"/>
 </div>
 
 </div>
