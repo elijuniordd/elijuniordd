@@ -122,37 +122,6 @@ Salesforce para rastrear cafés especiais de Minas, da fazenda ao lote, com um p
 
 -----
 
-<!-- XADREZ:INICIO -->
-
-<div>
-
-:chess_pawn:&nbsp;Xadrez da comunidade:
-
-<div align="center">
-
-<img src="assets/xadrez.svg?lance=0" width="420" alt="Tabuleiro da partida em andamento"/>
-
-</div>
-
-Qualquer pessoa pode jogar. É a vez das **brancas**. Clique num lance: abre um pedido pronto no GitHub, é só enviar. Em menos de um minuto o tabuleiro se atualiza.
-
-| Peça | De | Para |
-| :-: | :-: | :-- |
-| Peão | **a2** | [a3](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Ca2a3&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20a2a3.%20N%C3%A3o%20precisa%20escrever%20nada.) · [a4](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Ca2a4&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20a2a4.%20N%C3%A3o%20precisa%20escrever%20nada.) |
-| Cavalo | **b1** | [a3](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Cb1a3&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20b1a3.%20N%C3%A3o%20precisa%20escrever%20nada.) · [c3](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Cb1c3&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20b1c3.%20N%C3%A3o%20precisa%20escrever%20nada.) |
-| Peão | **b2** | [b3](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Cb2b3&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20b2b3.%20N%C3%A3o%20precisa%20escrever%20nada.) · [b4](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Cb2b4&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20b2b4.%20N%C3%A3o%20precisa%20escrever%20nada.) |
-| Peão | **c2** | [c3](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Cc2c3&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20c2c3.%20N%C3%A3o%20precisa%20escrever%20nada.) · [c4](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Cc2c4&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20c2c4.%20N%C3%A3o%20precisa%20escrever%20nada.) |
-| Peão | **d2** | [d3](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Cd2d3&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20d2d3.%20N%C3%A3o%20precisa%20escrever%20nada.) · [d4](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Cd2d4&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20d2d4.%20N%C3%A3o%20precisa%20escrever%20nada.) |
-| Peão | **e2** | [e3](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Ce2e3&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20e2e3.%20N%C3%A3o%20precisa%20escrever%20nada.) · [e4](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Ce2e4&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20e2e4.%20N%C3%A3o%20precisa%20escrever%20nada.) |
-| Peão | **f2** | [f3](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Cf2f3&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20f2f3.%20N%C3%A3o%20precisa%20escrever%20nada.) · [f4](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Cf2f4&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20f2f4.%20N%C3%A3o%20precisa%20escrever%20nada.) |
-| Cavalo | **g1** | [f3](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Cg1f3&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20g1f3.%20N%C3%A3o%20precisa%20escrever%20nada.) · [h3](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Cg1h3&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20g1h3.%20N%C3%A3o%20precisa%20escrever%20nada.) |
-| Peão | **g2** | [g3](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Cg2g3&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20g2g3.%20N%C3%A3o%20precisa%20escrever%20nada.) · [g4](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Cg2g4&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20g2g4.%20N%C3%A3o%20precisa%20escrever%20nada.) |
-| Peão | **h2** | [h3](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Ch2h3&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20h2h3.%20N%C3%A3o%20precisa%20escrever%20nada.) · [h4](https://github.com/elijuniordd/elijuniordd/issues/new?title=xadrez%7Ch2h4&body=Clique%20em%20Create%20%28ou%20Submit%20new%20issue%29%20para%20jogar%20h2h4.%20N%C3%A3o%20precisa%20escrever%20nada.) |
-
-</div>
-
-<!-- XADREZ:FIM -->
-
 -----
 
 <div align="center">
