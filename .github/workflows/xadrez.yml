@@ -1,0 +1,59 @@
+name: Xadrez
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: xadrez
+  cancel-in-progress: false
+
+jobs:
+  jogar:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'xadrez|')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar a biblioteca de xadrez
+        run: pip install "chess==1.11.2"
+
+      - name: Fazer o lance
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          REPO: ${{ github.repository }}
+          REPO_OWNER: ${{ github.repository_owner }}
+          RESPOSTA: ${{ runner.temp }}/resposta.md
+        run: python xadrez/jogo.py
+
+      - name: Salvar o tabuleiro
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/xadrez.svg xadrez/estado.json
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+          else
+            git commit -m "Xadrez: lance de ${{ github.event.issue.user.login || 'manutenção' }}"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Responder e fechar o pedido
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMERO: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUMERO" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/resposta.md"
+          gh issue close "$NUMERO" --repo "$GITHUB_REPOSITORY"
