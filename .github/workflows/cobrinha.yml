@@ -5,7 +5,7 @@ on:
     - cron: "0 6 * * *"
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, perfil-cores]
 
 permissions:
   contents: write
@@ -20,12 +20,13 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/cobrinha.svg?color_snake=#2F529E&color_dots=#EDE3CF,#DDBF8A,#C9A46C,#9C7944,#5C4423
+            dist/cobrinha.svg?color_snake=#2F529E
+            dist/cobrinha-escura.svg?palette=github-dark&color_snake=#58A6FF
 
       - name: Salvar na branch output
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
-          target_branch: output
+          target_branch: ${{ github.ref_name == 'perfil-cores' && 'output-previa' || 'output' }}
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

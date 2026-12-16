@@ -50,6 +50,8 @@
 <img alt="Flows" src="https://img.shields.io/badge/Flows-032D60?style=for-the-badge&logo=salesforce&logoColor=white"/>
 <img alt="SOQL" src="https://img.shields.io/badge/SOQL-0176D3?style=for-the-badge&logo=salesforce&logoColor=white"/>
 <br /><br />
+<a href="https://www.salesforce.com/trailblazer/elijddias" target="_blank"><img alt="Trailhead: Ranger" src="assets/trailhead-ranger.svg" width="320"/></a>
+<br /><br />
 <a href="https://skillicons.dev" target="_blank"><img alt="Skills" src="https://skillicons.dev/icons?i=java,spring,js,ts,react,vite,html,css,mongodb,mysql,nodejs,git,github,vscode,idea,postman&perline=8"/></a>
 
 </div>
@@ -128,7 +130,11 @@ Salesforce para rastrear cafés especiais de Minas, da fazenda ao lote, com um p
 :snake:&nbsp;Minhas contribuições:
 
 <div align="center">
-<img alt="Cobrinha comendo os quadradinhos de contribuição do GitHub" src="https://raw.githubusercontent.com/elijuniordd/elijuniordd/output/cobrinha.svg"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elijuniordd/elijuniordd/output/cobrinha-escura.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elijuniordd/elijuniordd/output/cobrinha.svg"/>
+  <img alt="Cobrinha comendo os quadradinhos de contribuição do GitHub" src="https://raw.githubusercontent.com/elijuniordd/elijuniordd/output/cobrinha.svg"/>
+</picture>
 </div>
 
 </div>
