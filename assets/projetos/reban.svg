@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="pasto" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bbf7d0"/>
+      <stop offset="1" stop-color="#4ade80"/>
+    </linearGradient>
+    <pattern id="grade" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#166534" stroke-opacity="0.15" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#pasto)"/>
+  <rect width="640" height="360" fill="url(#grade)"/>
+
+  <!-- piquete sendo demarcado no mapa -->
+  <polygon points="70,90 250,60 300,190 130,250" fill="#16a34a" fill-opacity="0.25"
+           stroke="#14532d" stroke-width="4" stroke-linejoin="round" stroke-dasharray="720" stroke-dashoffset="720">
+    <animate attributeName="stroke-dashoffset" values="720;0;0" keyTimes="0;0.6;1" dur="6s" repeatCount="indefinite"/>
+  </polygon>
+  <g fill="#fff" stroke="#14532d" stroke-width="3">
+    <circle cx="70" cy="90" r="7"/><circle cx="250" cy="60" r="7"/><circle cx="300" cy="190" r="7"/><circle cx="130" cy="250" r="7"/>
+  </g>
+  <rect x="140" y="140" width="86" height="26" rx="6" fill="#14532d"/>
+  <text x="183" y="158" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">4,2 ha</text>
+
+  <!-- sede da propriedade -->
+  <g transform="translate(330 250)">
+    <path d="M0 -40 L22 -62 L44 -40 Z" fill="#b91c1c"/>
+    <rect x="4" y="-40" width="36" height="30" fill="#fef3c7" stroke="#78350f" stroke-width="2"/>
+    <rect x="17" y="-26" width="10" height="16" fill="#78350f"/>
+  </g>
+
+  <!-- painel do rebanho -->
+  <g transform="translate(400 60)">
+    <rect width="210" height="240" rx="16" fill="#0d1117"/>
+    <text x="20" y="38" fill="#4ade80" font-size="18" font-weight="700">Reban.io</text>
+    <text x="20" y="74" fill="#a1a1aa" font-size="12">Rebanho</text>
+    <text x="20" y="104" fill="#fff" font-size="30" font-weight="700">128</text>
+    <text x="80" y="104" fill="#a1a1aa" font-size="13">cabeças</text>
+    <g font-size="12" fill="#e4e4e7">
+      <rect x="20" y="126" width="170" height="30" rx="8" fill="#1f2937"/>
+      <circle cx="36" cy="141" r="5" fill="#4ade80"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+      <text x="50" y="145">Proprietário</text>
+      <rect x="20" y="164" width="170" height="30" rx="8" fill="#1f2937"/>
+      <circle cx="36" cy="179" r="5" fill="#facc15"/>
+      <text x="50" y="183">Vaqueiro</text>
+      <rect x="20" y="202" width="170" height="30" rx="8" fill="#1f2937"/>
+      <circle cx="36" cy="217" r="5" fill="#38bdf8"/>
+      <text x="50" y="221">Consultor</text>
+    </g>
+  </g>
+</svg>

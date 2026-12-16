@@ -1,7 +1,7 @@
 <!-- README de perfil de elijuniordd -->
 
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Eli Dias, Salesforce Developer em Belo Horizonte, MG."/>
+  <img src="assets/header.svg" width="100%" alt="Eli Dias, estagiário de desenvolvimento Salesforce em Belo Horizonte, MG."/>
 </p>
 
 -----
@@ -49,6 +49,7 @@
 <img alt="Apex" src="https://img.shields.io/badge/Apex-1798C1?style=for-the-badge&logo=salesforce&logoColor=white"/>
 <img alt="Flows" src="https://img.shields.io/badge/Flows-032D60?style=for-the-badge&logo=salesforce&logoColor=white"/>
 <img alt="SOQL" src="https://img.shields.io/badge/SOQL-0176D3?style=for-the-badge&logo=salesforce&logoColor=white"/>
+<img alt="LWC" src="https://img.shields.io/badge/LWC-0B5CAB?style=for-the-badge&logo=salesforce&logoColor=white"/>
 <br /><br />
 <a href="https://www.salesforce.com/trailblazer/elijddias" target="_blank"><img alt="Trailhead: Ranger" src="assets/trailhead-ranger.svg" width="320"/></a>
 <br /><br />
@@ -74,6 +75,17 @@
 <sub>Projeto principal</sub><br /><br />
 Salesforce para rastrear cafés especiais de Minas, da fazenda ao lote, com um portal do comprador que filtra pela nota SCA.<br /><br />
 <code>Apex</code> <code>LWC</code> <code>Flow</code> <code>Salesforce CLI</code>
+</td>
+</tr>
+<tr>
+<td width="300" align="center">
+<a href="https://reban-io.vercel.app" target="_blank"><img src="assets/projetos/reban.svg" width="280" alt="Capa animada do Reban.io"/></a>
+</td>
+<td>
+<b>:cow:&nbsp;<a href="https://reban-io.vercel.app" target="_blank">Reban.io</a></b><br />
+<sub>Projeto em equipe, no ar</sub><br /><br />
+Gestão de rebanho bovino feita em equipe de 5 na PUC Minas. Fiz o controle de acesso por perfil, os convites de equipe, o mapa de piquetes e a recuperação de senha.<br /><br />
+<code>Java</code> <code>Spring Boot</code> <code>MongoDB</code> <code>React</code>
 </td>
 </tr>
 </table>
