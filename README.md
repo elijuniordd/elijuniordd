@@ -122,8 +122,6 @@ Salesforce para rastrear cafés especiais de Minas, da fazenda ao lote, com um p
 
 -----
 
------
-
 <div align="center">
 <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00A1E0&center=true&vCenter=true&width=435&lines=%2F%2F+Obrigado+pela+visita!"/>
 </div>
